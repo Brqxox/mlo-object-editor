@@ -1,0 +1,40 @@
+# Python and local editor settings
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Local Blender and conversion tools
+.mlo-wall-editor/
+.mlo-object-editor/
+*.dll
+*.exe
+*.nupkg
+*.blend*
+
+# Resource contents and generated exports
+stream/
+*_edited*/
+*.ydr
+*.ybn
+*.ydd
+*.yft
+*.ytd
+*.ymap
+*.ytyp
+*.ymf
+*.ydr.xml
+*.ybn.xml
+*.ydd.xml
+*.yft.xml
+*.ytd.xml
+*.ymap.xml
+*.ytyp.xml
+
+# Packages and temporary output
+build/
+dist/
+*.zip
+*.tmp
